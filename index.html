@@ -233,4 +233,71 @@ footer span{color:var(--gold)}
   <p>خلف هذا الباب رسالة أخيرة تنتظركِ.</p>
   <button class="btn gold" onclick="revealGarden()">افتحي باب الحديقة</button>
   <div class="garden-content">
-   <di
+   <div class="garden-flowers">🌹 🌹 🌹 🌹 🌹</div>
+   <div class="garden-message">يا رحمة، لو كان للحب مكان يمكن أن نراه، لتمنيت أن يكون حديقة واسعة، فيها ورد كثير، وسماء هادئة، ومكان صغير نجلس فيه بعيدًا عن ضجيج العالم.<br><br>اخترت لكِ هذه الحديقة لأنني أردت أن أخبئ لكِ هنا شيئًا من قلبي؛ شيئًا يقول إنكِ عزيزة، وإن وجودكِ له قيمة لا تختصرها رسالة ولا هدية.</div>
+   <div class="ornament">✧ ❦ ✧</div>
+   <p style="color:var(--gold);font-family:Amiri;font-size:24px">هذه الحديقة لكِ... كلما اشتقتِ إلى الورد.</p>
+  </div>
+ </div>
+</section>
+
+<div class="divider"></div>
+
+<section id="last">
+ <div class="section-title"><h2>قبل أن تنتهي الليلة</h2><p>كلمة أخيرة لصاحبة القلب الجميل</p></div>
+ 
+<div class="final-note">
+  مش عارف إذا كنت قدرت أوصف لكِ قد إيه إنتِ غالية عندي، لكن عارف إن كل حاجة حلوة في الليلة دي بدأت من وجودكِ في حياتي.
+  <br><br>
+  أتمنى أن تظل ضحكتكِ قريبة، وأن تحمل لكِ الأيام من الفرح ما يليق بقلبكِ، وأن تعرفي دائمًا أنكِ محبوبة ومقدّرة.
+  <div class="signature">إلى رحمة... بكل الحب ♡</div>
+ </div>
+</section>
+
+<footer>
+ <div class="ornament">❦</div>
+ صُنعت هذه الليلة بحب، من أجلكِ أنتِ
+ <br><span>ليلة رحمة © 2026</span>
+</footer>
+
+<div class="viewer" id="viewer" onclick="hidePhoto()">
+ <button aria-label="إغلاق" onclick="event.stopPropagation();hidePhoto()">×</button>
+ <img id="viewerImage" src="" alt="صورة رحمة">
+ <div class="viewer-caption" id="viewerCaption"></div>
+</div>
+<script>
+const photoCaptions=[
+"كأن الجمال حين أراد أن يتجسد، اختار ملامحكِ.",
+"في عينيكِ شيء يجعلني أنسى أن للعالم وجوهًا أخرى.",
+"ما أجملكِ حين تكونين أنتِ، بلا محاولة منكِ لتكوني جميلة.",
+"أحبكِ بطريقة تجعل التفاصيل الصغيرة فيكِ حكايات لا أملّها.",
+"لو كان للورد أن يغار، لاختار أن يبتعد عن صورتكِ."
+];
+
+function toggleCard(button){
+ const card=button.closest('.envelope-card');
+ card.classList.toggle('open');
+ button.textContent=card.classList.contains('open')?'أغلقي الظرف':'افتحي الظرف';
+}
+function toggleRose(card){card.classList.toggle('open')}
+function revealGarden(){
+ const garden=document.getElementById('secretGarden');
+ garden.classList.toggle('revealed');
+ garden.querySelector('button').textContent=garden.classList.contains('revealed')?'أغلقي الحديقة':'افتحي باب الحديقة';
+}
+function showPhoto(index){
+ const photos=document.querySelectorAll('.photo img');
+ document.getElementById('viewerImage').src=photos[index].src;
+ document.getElementById('viewerCaption').textContent=photoCaptions[index];
+ document.getElementById('viewer').classList.add('show');
+}
+function hidePhoto(){document.getElementById('viewer').classList.remove('show')}
+document.querySelectorAll('audio').forEach(player=>{
+ player.addEventListener('play',()=>{
+  document.querySelectorAll('audio').forEach(other=>{if(other!==player)other.pause()});
+ });
+});
+document.addEventListener('keydown',event=>{if(event.key==='Escape')hidePhoto()});
+</script>
+</body>
+</html>
