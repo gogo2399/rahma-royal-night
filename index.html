@@ -7,526 +7,230 @@
 <meta name="theme-color" content="#260812">
 <title>ليلة رحمة | The Royal Night</title>
 <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cairo:wght@400;500;600;700&display=swap" rel="stylesheet">
-
 <style>
-:root{
-  --wine:#4b101f;
-  --dark:#18060c;
-  --wine2:#2b0a14;
-  --gold:#d9b66f;
-  --cream:#f8edda;
-  --muted:#d5bfae;
-}
+:root{--wine:#4b101f;--dark:#18060c;--wine2:#2b0a14;--gold:#d9b66f;--cream:#f8edda;--muted:#d5bfae}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
-body{
-  margin:0;background:var(--dark);color:var(--cream);
-  font-family:'Cairo',sans-serif;line-height:1.9;
-}
+body{margin:0;background:var(--dark);color:var(--cream);font-family:'Cairo',sans-serif;line-height:1.9}
 button{font-family:inherit}
-a{color:inherit}
-.hero{
-  min-height:100vh;display:flex;align-items:center;justify-content:center;
-  text-align:center;padding:35px 20px;position:relative;overflow:hidden;
-  background:
-    radial-gradient(ellipse at 50% 45%,#70223977,transparent 60%),
-    linear-gradient(145deg,#16060c,#541323 55%,#210812);
-}
-.hero:before,.hero:after{
-  content:"✦";position:absolute;color:#d9b66f33;font-size:160px;
-  animation:float 7s ease-in-out infinite;
-}
-.hero:before{top:5%;right:5%}
-.hero:after{bottom:5%;left:5%;animation-delay:2s}
+.hero{min-height:100vh;display:flex;align-items:center;justify-content:center;text-align:center;padding:35px 20px;position:relative;overflow:hidden;background:radial-gradient(ellipse at 50% 45%,#70223977,transparent 60%),linear-gradient(145deg,#16060c,#541323 55%,#210812)}
+.hero:before,.hero:after{content:"✦";position:absolute;color:#d9b66f33;font-size:160px;animation:float 7s ease-in-out infinite}
+.hero:before{top:5%;right:5%}.hero:after{bottom:5%;left:5%;animation-delay:2s}
 .hero-content{max-width:780px;position:relative;z-index:1}
 .eyebrow{color:var(--gold);letter-spacing:4px;font-size:12px}
-h1{
-  font-family:'Amiri',serif;color:var(--gold);
-  font-size:clamp(60px,13vw,110px);line-height:1.25;margin:15px 0;
-  text-shadow:0 0 35px #d9b66f55;
-}
+h1{font-family:'Amiri',serif;color:var(--gold);font-size:clamp(60px,13vw,110px);line-height:1.25;margin:15px 0;text-shadow:0 0 35px #d9b66f55}
 .hero p{font-family:'Amiri',serif;font-size:clamp(20px,4vw,27px);margin:8px}
 .ornament{color:var(--gold);font-size:27px;margin:18px}
-.btn{
-  display:inline-block;padding:12px 30px;border:1px solid var(--gold);
-  color:var(--gold);text-decoration:none;border-radius:30px;
-  margin:12px 5px;transition:.3s;background:transparent;cursor:pointer;
-  font-size:15px;
-}
+.btn{display:inline-block;padding:12px 30px;border:1px solid var(--gold);color:var(--gold);text-decoration:none;border-radius:30px;margin:12px 5px;transition:.3s;background:transparent;cursor:pointer;font-size:15px}
 .btn:hover{background:var(--gold);color:var(--dark);transform:translateY(-3px)}
 .btn.gold{background:var(--gold);color:var(--dark)}
 section{padding:75px 20px;max-width:1100px;margin:auto}
 .section-title{text-align:center;margin-bottom:38px}
-.section-title h2{
-  font-family:'Amiri',serif;color:var(--gold);font-size:clamp(32px,6vw,45px);
-  margin:0;
-}
+.section-title h2{font-family:'Amiri',serif;color:var(--gold);font-size:clamp(32px,6vw,45px);margin:0}
 .section-title p{color:var(--muted);margin:5px 0}
 .divider{height:1px;background:linear-gradient(90deg,transparent,var(--gold),transparent)}
-.intro{
-  text-align:center;font-family:'Amiri',serif;font-size:24px;
-  max-width:760px;margin:auto;color:#f5e6d3;
-}
+.intro{text-align:center;font-family:'Amiri',serif;font-size:24px;max-width:760px;margin:auto;color:#f5e6d3}
 .intro p{margin:12px 0}
-.small-note{font-size:15px;color:var(--muted);text-align:center}
-.grid{
-  display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
-  gap:18px;
-}
-.card{
-  background:linear-gradient(145deg,#451321,#260812);
-  border:1px solid #d9b66f55;border-radius:15px;padding:23px;
-  text-align:center;box-shadow:0 12px 30px #0003;
-}
+.small-note{font-size:14px;color:var(--muted);text-align:center}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px}
+.card{background:linear-gradient(145deg,#451321,#260812);border:1px solid #d9b66f55;border-radius:15px;padding:23px;text-align:center;box-shadow:0 12px 30px #0003}
 .card h3{font-family:'Amiri',serif;color:var(--gold);font-size:25px;margin:5px}
 .card p{color:#e4d2c1;font-size:14px}
 .symbol{font-size:37px;color:var(--gold)}
-/* envelopes */
 .envelope-card{transition:.3s}
 .envelope-card:hover{transform:translateY(-5px);border-color:var(--gold)}
-.envelope{
-  width:105px;height:75px;margin:14px auto 18px;position:relative;
-  background:#c9a66b;border-radius:5px;cursor:pointer;
-  box-shadow:0 7px 18px #0005;
-}
-.envelope:before{
-  content:"";position:absolute;inset:0;
-  background:#e5c78d;clip-path:polygon(0 0,100% 0,50% 58%);
-}
-.envelope:after{
-  content:"";position:absolute;inset:0;
-  background:#b88c50;clip-path:polygon(0 100%,50% 48%,100% 100%);
-}
-.envelope span{
-  position:absolute;z-index:2;top:24px;left:38px;
-  color:#6a1827;font-size:27px;
-}
-.open-letter{
-  display:none;margin-top:15px;padding:17px;
-  background:#f6e8d1;color:#4b1923;border-radius:10px;
-  font-family:'Amiri',serif;font-size:20px;text-align:center;
-  animation:appear .5s ease;
-}
+.envelope{width:105px;height:75px;margin:14px auto 18px;position:relative;background:#c9a66b;border-radius:5px;box-shadow:0 7px 18px #0005}
+.envelope:before{content:"";position:absolute;inset:0;background:#e5c78d;clip-path:polygon(0 0,100% 0,50% 58%)}
+.envelope:after{content:"";position:absolute;inset:0;background:#b88c50;clip-path:polygon(0 100%,50% 48%,100% 100%)}
+.envelope span{position:absolute;z-index:2;top:24px;left:38px;color:#6a1827;font-size:27px}
+.open-letter{display:none;margin-top:15px;padding:17px;background:#f6e8d1;color:#4b1923;border-radius:10px;font-family:'Amiri',serif;font-size:20px;text-align:center;animation:appear .5s ease}
 .envelope-card.open .open-letter{display:block}
 .envelope-card.open .envelope{transform:scale(1.08)}
-/* roses */
 .rose-card{cursor:pointer;transition:.3s;overflow:hidden}
 .rose-card:hover{transform:translateY(-5px);border-color:var(--gold)}
 .rose-buds{font-size:38px;letter-spacing:-8px;margin:12px}
-.rose-message{
-  display:none;background:#f6e8d1;color:#4b1923;
-  border-radius:10px;padding:17px;margin-top:15px;
-  font-family:'Amiri',serif;font-size:20px;animation:appear .5s ease;
-}
+.rose-message{display:none;background:#f6e8d1;color:#4b1923;border-radius:10px;padding:17px;margin-top:15px;font-family:'Amiri',serif;font-size:20px;animation:appear .5s ease}
 .rose-card.open .rose-message{display:block}
 .rose-card.open .rose-buds{animation:bloom .7s ease}
 .rose-card .hint{font-size:12px;color:var(--gold)}
-/* gallery */
-.gallery{
-  display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:16px;
-}
-.photo{
-  background:#35101b;border:1px solid #b995554d;padding:8px;
-  border-radius:10px;overflow:hidden;cursor:pointer;
-}
-.photo img{
-  display:block;width:100%;height:280px;object-fit:cover;
-  border-radius:6px;transition:.4s;
-}
-.photo:hover img{transform:scale(1.04)}
-/* music */
+/* الصور والغزل */
+.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:17px}
+.photo{position:relative;background:#35101b;border:1px solid #b995554d;padding:7px;border-radius:12px;overflow:hidden;cursor:pointer;min-height:250px}
+.photo img{display:block;width:100%;height:290px;object-fit:cover;border-radius:7px;transition:.5s}
+.photo:hover img{transform:scale(1.045)}
+.photo-caption{position:absolute;bottom:7px;right:7px;left:7px;padding:25px 12px 12px;background:linear-gradient(transparent,#18060cf2 35%);border-radius:0 0 7px 7px;text-align:center;font-family:'Amiri',serif;font-size:19px;color:#fff2dc;text-shadow:0 2px 5px #000;pointer-events:none}
+.photo-caption span{display:block;color:var(--gold);font-size:12px;margin-bottom:3px}
+/* الخاطرة */
+.reflection{max-width:850px;margin:auto;background:linear-gradient(145deg,#f6ead6,#ead6b9);color:#49202a;border:5px double #b48a4c;outline:1px solid #d9b66f55;outline-offset:7px;border-radius:5px;padding:clamp(25px,6vw,55px);box-shadow:0 15px 45px #0006;position:relative}
+.reflection:before,.reflection:after{content:"❦";position:absolute;color:#b48a4c;font-size:28px}
+.reflection:before{top:8px;right:14px}.reflection:after{bottom:8px;left:14px}
+.reflection h2{font-family:'Amiri',serif;text-align:center;color:#7b263a;font-size:36px;margin:0 0 5px}
+.reflection .subtitle{text-align:center;color:#987449;font-size:13px;margin-bottom:25px}
+.reflection p{font-family:'Amiri',serif;font-size:22px;line-height:2.15;margin:15px 0;text-align:justify}
+.reflection .closing{text-align:center;color:#8a2940;font-size:27px;margin-top:30px}
+.reflection .signature{text-align:center;color:#987449;font-family:'Amiri',serif;font-size:21px}
+/* الصوتيات */
 .music-list{display:grid;gap:15px;max-width:760px;margin:auto}
-.track{
-  background:linear-gradient(110deg,#42101e,#260812);
-  border:1px solid #b9955555;border-radius:12px;padding:17px 20px;
-  display:flex;align-items:center;justify-content:space-between;
-  gap:15px;flex-wrap:wrap;
-}
+.track{background:linear-gradient(110deg,#42101e,#260812);border:1px solid #b9955555;border-radius:12px;padding:17px 20px;display:flex;align-items:center;justify-content:space-between;gap:15px;flex-wrap:wrap}
 .track strong{color:var(--gold);font-family:'Amiri',serif;font-size:22px}
 .track audio{width:100%;max-width:370px;height:38px}
 .featured{border:1px solid var(--gold);box-shadow:0 0 25px #d9b66f22}
-.track .track-icon{font-size:25px}
-/* secret garden */
-.garden{
-  background:
-    radial-gradient(ellipse at center,#5b1c31aa,transparent 70%),
-    linear-gradient(145deg,#1a0911,#30101c);
-  border:1px solid #d9b66f66;border-radius:20px;
-  padding:40px 20px;text-align:center;
-}
+.track-icon{font-size:25px}
+/* الحديقة */
+.garden{background:radial-gradient(ellipse at center,#5b1c31aa,transparent 70%),linear-gradient(145deg,#1a0911,#30101c);border:1px solid #d9b66f66;border-radius:20px;padding:40px 20px;text-align:center}
 .garden-content{display:none;animation:appear .8s ease}
 .garden.revealed .garden-content{display:block}
 .garden-flowers{font-size:30px;letter-spacing:5px;margin:15px}
-.garden-message{
-  max-width:700px;margin:20px auto;
-  font-family:'Amiri',serif;font-size:25px;color:#f8e9d7;
-}
-.final-note{
-  max-width:750px;margin:auto;text-align:center;padding:35px 25px;
-  border:1px solid #b9955577;background:#35101b;border-radius:15px;
-  font-family:'Amiri',serif;font-size:25px;
-}
+.garden-message{max-width:700px;margin:20px auto;font-family:'Amiri',serif;font-size:25px;color:#f8e9d7}
+.final-note{max-width:750px;margin:auto;text-align:center;padding:35px 25px;border:1px solid #b9955577;background:#35101b;border-radius:15px;font-family:'Amiri',serif;font-size:25px}
 .signature{color:var(--gold);margin-top:20px}
 footer{text-align:center;padding:45px 15px;color:#c5a875}
 footer span{color:var(--gold)}
-/* image viewer */
-.viewer{
-  display:none;position:fixed;z-index:99;inset:0;background:#080308ee;
-  align-items:center;justify-content:center;padding:20px;
-}
+/* تكبير الصورة */
+.viewer{display:none;position:fixed;z-index:99;inset:0;background:#080308f5;align-items:center;justify-content:center;padding:20px;flex-direction:column;gap:15px}
 .viewer.show{display:flex}
-.viewer img{max-width:95%;max-height:85vh;border:2px solid var(--gold);border-radius:10px}
-.viewer button{
-  position:absolute;top:20px;left:20px;background:transparent;
-  border:1px solid var(--gold);color:var(--gold);font-size:25px;
-  border-radius:50%;width:45px;height:45px;cursor:pointer;
-}
+.viewer img{max-width:95%;max-height:68vh;border:2px solid var(--gold);border-radius:10px;object-fit:contain}
+.viewer-caption{max-width:650px;text-align:center;font-family:'Amiri',serif;font-size:23px;color:#f8e9d7}
+.viewer button{position:absolute;top:15px;left:15px;background:#260812;border:1px solid var(--gold);color:var(--gold);font-size:25px;border-radius:50%;width:45px;height:45px;cursor:pointer}
 @keyframes float{50%{transform:translateY(-18px) rotate(12deg)}}
 @keyframes appear{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}
 @keyframes bloom{50%{transform:scale(1.18)}}
 @media(max-width:600px){
-  section{padding:55px 16px}
-  .track{justify-content:center;text-align:center}
-  .track audio{max-width:100%}
-  .photo img{height:245px}
-  .intro{font-size:21px}
+ section{padding:55px 16px}.track{justify-content:center;text-align:center}.track audio{max-width:100%}
+ .photo img{height:250px}.intro{font-size:21px}.reflection p{font-size:19px}
 }
 </style>
 </head>
-
 <body>
 
 <header class="hero">
-  <div class="hero-content">
-    <div class="eyebrow">A NIGHT MADE FOR YOU</div>
-    <div class="ornament">✧ ❖ ✧</div>
-    <h1>ليلة رحمة</h1>
-    <p>هذه الليلة تشبهكِ...</p>
-    <p>دافئة، جميلة، ومليئة بالتفاصيل التي أحبها.</p>
-    <a class="btn gold" href="#welcome">ادخلي إلى ليلتكِ</a>
-    <div class="ornament">❦</div>
-    <div class="eyebrow">THE ROYAL NIGHT OF RAHMA</div>
-  </div>
+ <div class="hero-content">
+  <div class="eyebrow">A NIGHT MADE FOR YOU</div>
+  <div class="ornament">✧ ❖ ✧</div>
+  <h1>ليلة رحمة</h1>
+  <p>هذه الليلة تشبهكِ...</p>
+  <p>دافئة، جميلة، ومليئة بالتفاصيل التي أحبها.</p>
+  <a class="btn gold" href="#welcome">ادخلي إلى ليلتكِ</a>
+  <div class="ornament">❦</div>
+  <div class="eyebrow">THE ROYAL NIGHT OF RAHMA</div>
+ </div>
 </header>
 
 <div class="divider"></div>
 
 <section id="welcome">
-  <div class="section-title">
-    <h2>إلى صاحبة هذه الليلة</h2>
-    <p>رسالة صغيرة قبل أن تبدأ الحكاية</p>
-  </div>
-  <div class="intro">
-    <p>يا رحمة،</p>
-    <p>
-      أردت أن أصنع لكِ ليلة مختلفة، تشبه شيئًا من جمالكِ
-      في عينيّ. جمعت فيها بعض الصور، وبعض الأغاني التي
-      غنيتها لكِ بصوتي، والكثير من الكلام الذي لا تكفيه الكلمات.
-    </p>
-    <p>كل تفصيلة هنا اختيرت لأنكِ أنتِ.</p>
-    <div class="ornament">✧</div>
-    <p>والآن... اختاري بابًا من أبواب الحكاية.</p>
-  </div>
+ <div class="section-title">
+  <h2>إلى صاحبة هذه الليلة</h2>
+  <p>رسالة صغيرة قبل أن تبدأ الحكاية</p>
+ </div>
+ <div class="intro">
+  <p>يا رحمة،</p>
+  <p>أردت أن أصنع لكِ ليلة مختلفة، تشبه شيئًا من جمالكِ في عينيّ. جمعت فيها بعض الصور، وبعض الأغاني التي غنيتها لكِ بصوتي، والكثير من الكلام الذي لا تكفيه الكلمات.</p>
+  <p>كل تفصيلة هنا اختيرت لأنكِ أنتِ.</p>
+  <div class="ornament">✧</div>
+  <p>والآن... اختاري بابًا من أبواب الحكاية.</p>
+ </div>
 </section>
 
 <div class="divider"></div>
 
 <section id="letters">
-  <div class="section-title">
-    <h2>مكتبة رسائل القلب</h2>
-    <p>أظرف صغيرة، تخبئ كلامًا كبيرًا</p>
-  </div>
-
-  <div class="grid">
-    <div class="card envelope-card">
-      <div class="envelope"><span>♡</span></div>
-      <h3>حين أشتاق إليكِ</h3>
-      <p>رسالة من قلب لا يعرف كيف يختصر الشوق.</p>
-      <button class="btn" onclick="toggleCard(this)">افتحي الظرف</button>
-      <div class="open-letter">
-        أشتاق إليكِ حتى في الأيام العادية، في التفاصيل التي لا ينتبه إليها أحد. أجدكِ في أغنية، وفي كلمة، وفي لحظة صمت... كأن قلبي اعتاد أن يراكِ في كل شيء جميل.
-      </div>
-    </div>
-
-    <div class="card envelope-card">
-      <div class="envelope"><span>♡</span></div>
-      <h3>مكانكِ في قلبي</h3>
-      <p>عن المكان الذي لا يشبه أي مكان.</p>
-      <button class="btn" onclick="toggleCard(this)">افتحي الظرف</button>
-      <div class="open-letter">
-        لكِ في قلبي مكان لا يزاحمكِ فيه أحد، ولا تشبهه الأماكن الأخرى. أنتِ لستِ تفصيلة عابرة في حكايتي، بل من أجمل ما حدث فيها، ومن الأشياء التي أتمنى أن تبقى.
-      </div>
-    </div>
-
-    <div class="card envelope-card">
-      <div class="envelope"><span>♡</span></div>
-      <h3>أحب تفاصيلكِ</h3>
-      <p>أشياء صغيرة تصنع عالمًا كاملًا.</p>
-      <button class="btn" onclick="toggleCard(this)">افتحي الظرف</button>
-      <div class="open-letter">
-        أحب ضحكتكِ، وطريقتكِ في الكلام، وتفاصيلكِ التي ربما لا تلاحظينها أنتِ. أحب الأشياء التي تجعلكِ أنتِ، وأحب أنني كلما عرفتكِ أكثر وجدت سببًا جديدًا لأحبكِ.
-      </div>
-    </div>
-
-    <div class="card envelope-card">
-      <div class="envelope"><span>♡</span></div>
-      <h3>لو كان لي أمنية</h3>
-      <p>أمنية بسيطة بحجم العالم.</p>
-      <button class="btn" onclick="toggleCard(this)">افتحي الظرف</button>
-      <div class="open-letter">
-        لو كان لي أن أختار أمنية واحدة، لاخترت أن تظل الحياة لطيفة بقلبكِ، وأن تجدي فيها من الفرح ما يليق بكِ، وأن أكون حاضرًا في أيامكِ الجميلة كما أنتِ حاضرة في أجمل أمنياتي.
-      </div>
-    </div>
-
-    <div class="card envelope-card">
-      <div class="envelope"><span>♡</span></div>
-      <h3>أنتِ الحكاية</h3>
-      <p>كلمات لا تحتاج إلى مناسبة.</p>
-      <button class="btn" onclick="toggleCard(this)">افتحي الظرف</button>
-      <div class="open-letter">
-        لا أعرف كيف أشرح لكِ أن وجودكِ غيّر شكل أشياء كثيرة في داخلي. صارت بعض الأغاني أقرب، وبعض الأماكن أجمل، وصار لكلمة واحدة منكِ أثر لا تصنعه كلمات كثيرة من غيركِ.
-      </div>
-    </div>
-
-    <div class="card envelope-card">
-      <div class="envelope"><span>♡</span></div>
-      <h3>وعد المحب</h3>
-      <p>عن الود الذي أرجو أن يدوم.</p>
-      <button class="btn" onclick="toggleCard(this)">افتحي الظرف</button>
-      <div class="open-letter">
-        لا أعدكِ بحياة لا تعرف التعب، لكنني أتمنى أن نظل نعرف كيف نكون لطفاء مع بعضنا، وكيف نحفظ الود، وكيف نمنح الأيام فرصة أخرى لتصبح أجمل.
-      </div>
-    </div>
-  </div>
+ <div class="section-title"><h2>مكتبة رسائل القلب</h2><p>أظرف صغيرة، تخبئ كلامًا كبيرًا</p></div>
+ <div class="grid">
+  <div class="card envelope-card"><div class="envelope"><span>♡</span></div><h3>حين أشتاق إليكِ</h3><p>رسالة من قلب لا يعرف كيف يختصر الشوق.</p><button class="btn" onclick="toggleCard(this)">افتحي الظرف</button><div class="open-letter">أشتاق إليكِ حتى في الأيام العادية، في التفاصيل التي لا ينتبه إليها أحد. أجدكِ في أغنية، وفي كلمة، وفي لحظة صمت... كأن قلبي اعتاد أن يراكِ في كل شيء جميل.</div></div>
+  <div class="card envelope-card"><div class="envelope"><span>♡</span></div><h3>مكانكِ في قلبي</h3><p>عن المكان الذي لا يشبه أي مكان.</p><button class="btn" onclick="toggleCard(this)">افتحي الظرف</button><div class="open-letter">لكِ في قلبي مكان لا يزاحمكِ فيه أحد، ولا تشبهه الأماكن الأخرى. أنتِ لستِ تفصيلة عابرة في حكايتي، بل من أجمل ما حدث فيها، ومن الأشياء التي أتمنى أن تبقى.</div></div>
+  <div class="card envelope-card"><div class="envelope"><span>♡</span></div><h3>أحب تفاصيلكِ</h3><p>أشياء صغيرة تصنع عالمًا كاملًا.</p><button class="btn" onclick="toggleCard(this)">افتحي الظرف</button><div class="open-letter">أحب ضحكتكِ، وطريقتكِ في الكلام، وتفاصيلكِ التي ربما لا تلاحظينها أنتِ. أحب الأشياء التي تجعلكِ أنتِ، وأحب أنني كلما عرفتكِ أكثر وجدت سببًا جديدًا لأحبكِ.</div></div>
+  <div class="card envelope-card"><div class="envelope"><span>♡</span></div><h3>لو كان لي أمنية</h3><p>أمنية بسيطة بحجم العالم.</p><button class="btn" onclick="toggleCard(this)">افتحي الظرف</button><div class="open-letter">لو كان لي أن أختار أمنية واحدة، لاخترت أن تظل الحياة لطيفة بقلبكِ، وأن تجدي فيها من الفرح ما يليق بكِ، وأن أكون حاضرًا في أيامكِ الجميلة كما أنتِ حاضرة في أجمل أمنياتي.</div></div>
+  <div class="card envelope-card"><div class="envelope"><span>♡</span></div><h3>أنتِ الحكاية</h3><p>كلمات لا تحتاج إلى مناسبة.</p><button class="btn" onclick="toggleCard(this)">افتحي الظرف</button><div class="open-letter">لا أعرف كيف أشرح لكِ أن وجودكِ غيّر شكل أشياء كثيرة في داخلي. صارت بعض الأغاني أقرب، وبعض الأماكن أجمل، وصار لكلمة واحدة منكِ أثر لا تصنعه كلمات كثيرة من غيركِ.</div></div>
+  <div class="card envelope-card"><div class="envelope"><span>♡</span></div><h3>وعد المحب</h3><p>عن الود الذي أرجو أن يدوم.</p><button class="btn" onclick="toggleCard(this)">افتحي الظرف</button><div class="open-letter">لا أعدكِ بحياة لا تعرف التعب، لكنني أتمنى أن نظل نعرف كيف نكون لطفاء مع بعضنا، وكيف نحفظ الود، وكيف نمنح الأيام فرصة أخرى لتصبح أجمل.</div></div>
+ </div>
 </section>
 
 <div class="divider"></div>
 
 <section id="roses">
-  <div class="section-title">
-    <h2>حديقة باقات الحب</h2>
-    <p>كل باقة لها حكاية... اختاري وردتكِ لتكتشفي رسالتها</p>
-  </div>
-
-  <div class="grid">
-    <div class="card rose-card" onclick="toggleRose(this)">
-      <div class="rose-buds">🌹🌹🌹</div>
-      <h3>باقة الشوق</h3>
-      <p>ورد أحمر يحمل رسالة اشتياق.</p>
-      <div class="hint">اضغطي على الباقة لتتفتح ♡</div>
-      <div class="rose-message">
-        لو استطعتُ أن أرسل إليكِ شيئًا مع كل نسمة هواء، لأرسلت وردة تخبركِ أن هناك قلبًا يشتاق إليكِ، ويتمنى لو كان قريبًا منكِ الآن.
-      </div>
-    </div>
-
-    <div class="card rose-card" onclick="toggleRose(this)">
-      <div class="rose-buds">🌹🌹🌹🌹</div>
-      <h3>باقة الامتنان</h3>
-      <p>لأن وجودكِ هدية جميلة.</p>
-      <div class="hint">اضغطي على الباقة لتتفتح ♡</div>
-      <div class="rose-message">
-        شكرًا لأنكِ أنتِ، بكل ما فيكِ من تفاصيل. شكرًا لكل لحظة جميلة، ولكل ضحكة، ولكل مرة جعلتِ فيها يومًا عاديًا يبدو مختلفًا. وجودكِ في حياتي شيء أقدّره كثيرًا.
-      </div>
-    </div>
-
-    <div class="card rose-card" onclick="toggleRose(this)">
-      <div class="rose-buds">🌹🌹🌹🌹🌹</div>
-      <h3>باقة الجمال</h3>
-      <p>إلى من لها جمالها الخاص في عينيّ.</p>
-      <div class="hint">اضغطي على الباقة لتتفتح ♡</div>
-      <div class="rose-message">
-        ليست الحكاية في وردة جميلة، بل في أنني كلما رأيت الجمال تذكرتكِ. لكِ حضور يترك في القلب أثرًا ناعمًا، كأن العالم يهدأ قليلًا حين تمرين بخاطري.
-      </div>
-    </div>
-
-    <div class="card rose-card" onclick="toggleRose(this)">
-      <div class="rose-buds">🌹🌹🌹</div>
-      <h3>باقة الأمان</h3>
-      <p>دعوة صغيرة لقلبكِ.</p>
-      <div class="hint">اضغطي على الباقة لتتفتح ♡</div>
-      <div class="rose-message">
-        أتمنى أن تكون أيامكِ رحيمة بكِ، وأن تجدي دائمًا ما يطمئن قلبكِ. تستحقين راحة لا يعكرها شيء، وفرحًا يأتيكِ من أبواب لا تتوقعينها.
-      </div>
-    </div>
-
-    <div class="card rose-card" onclick="toggleRose(this)">
-      <div class="rose-buds">🌹🌹🌹🌹</div>
-      <h3>باقة العمر</h3>
-      <p>للحكاية التي أحب أن تستمر.</p>
-      <div class="hint">اضغطي على الباقة لتتفتح ♡</div>
-      <div class="rose-message">
-        أحب أن أتخيل أمامنا أيامًا كثيرة، نكبر فيها وتكبر معها حكاياتنا. لا أريد للحب أن يكون كلمة جميلة فقط، بل ودًا نعتني به، وذكريات نصنعها، وتفاصيل تظل عزيزة علينا.
-      </div>
-    </div>
-
-    <div class="card rose-card" onclick="toggleRose(this)">
-      <div class="rose-buds">🌹🌹🌹🌹🌹</div>
-      <h3>باقة بلا سبب</h3>
-      <p>لأنكِ تستحقين الورد في كل وقت.</p>
-      <div class="hint">اضغطي على الباقة لتتفتح ♡</div>
-      <div class="rose-message">
-        لا مناسبة اليوم، ولا سبب محدد. فقط خطر اسمكِ على قلبي، فقررت أن أهديكِ وردًا وكلمات. أحيانًا أجمل ما في الحب أن نقوله دون انتظار مناسبة.
-      </div>
-    </div>
-  </div>
+ <div class="section-title"><h2>حديقة باقات الحب</h2><p>كل باقة لها حكاية... اختاري وردتكِ لتكتشفي رسالتها</p></div>
+ <div class="grid">
+  <div class="card rose-card" onclick="toggleRose(this)"><div class="rose-buds">🌹🌹🌹</div><h3>باقة الشوق</h3><p>ورد أحمر يحمل رسالة اشتياق.</p><div class="hint">اضغطي على الباقة لتتفتح ♡</div><div class="rose-message">لو استطعتُ أن أرسل إليكِ شيئًا مع كل نسمة هواء، لأرسلت وردة تخبركِ أن هناك قلبًا يشتاق إليكِ، ويتمنى لو كان قريبًا منكِ الآن.</div></div>
+  <div class="card rose-card" onclick="toggleRose(this)"><div class="rose-buds">🌹🌹🌹🌹</div><h3>باقة الامتنان</h3><p>لأن وجودكِ هدية جميلة.</p><div class="hint">اضغطي على الباقة لتتفتح ♡</div><div class="rose-message">شكرًا لأنكِ أنتِ، بكل ما فيكِ من تفاصيل. شكرًا لكل لحظة جميلة، ولكل ضحكة، ولكل مرة جعلتِ فيها يومًا عاديًا يبدو مختلفًا. وجودكِ في حياتي شيء أقدّره كثيرًا.</div></div>
+  <div class="card rose-card" onclick="toggleRose(this)"><div class="rose-buds">🌹🌹🌹🌹🌹</div><h3>باقة الجمال</h3><p>إلى من لها جمالها الخاص في عينيّ.</p><div class="hint">اضغطي على الباقة لتتفتح ♡</div><div class="rose-message">ليست الحكاية في وردة جميلة، بل في أنني كلما رأيت الجمال تذكرتكِ. لكِ حضور يترك في القلب أثرًا ناعمًا، كأن العالم يهدأ قليلًا حين تمرين بخاطري.</div></div>
+  <div class="card rose-card" onclick="toggleRose(this)"><div class="rose-buds">🌹🌹🌹</div><h3>باقة الأمان</h3><p>دعوة صغيرة لقلبكِ.</p><div class="hint">اضغطي على الباقة لتتفتح ♡</div><div class="rose-message">أتمنى أن تكون أيامكِ رحيمة بكِ، وأن تجدي دائمًا ما يطمئن قلبكِ. تستحقين راحة لا يعكرها شيء، وفرحًا يأتيكِ من أبواب لا تتوقعينها.</div></div>
+  <div class="card rose-card" onclick="toggleRose(this)"><div class="rose-buds">🌹🌹🌹🌹</div><h3>باقة العمر</h3><p>للحكاية التي أحب أن تستمر.</p><div class="hint">اضغطي على الباقة لتتفتح ♡</div><div class="rose-message">أحب أن أتخيل أمامنا أيامًا كثيرة، نكبر فيها وتكبر معها حكاياتنا. لا أريد للحب أن يكون كلمة جميلة فقط، بل ودًا نعتني به، وذكريات نصنعها، وتفاصيل تظل عزيزة علينا.</div></div>
+  <div class="card rose-card" onclick="toggleRose(this)"><div class="rose-buds">🌹🌹🌹🌹🌹</div><h3>باقة بلا سبب</h3><p>لأنكِ تستحقين الورد في كل وقت.</p><div class="hint">اضغطي على الباقة لتتفتح ♡</div><div class="rose-message">لا مناسبة اليوم، ولا سبب محدد. فقط خطر اسمكِ على قلبي، فقررت أن أهديكِ وردًا وكلمات. أحيانًا أجمل ما في الحب أن نقوله دون انتظار مناسبة.</div></div>
+ </div>
 </section>
 
 <div class="divider"></div>
 
 <section id="gallery">
-  <div class="section-title">
-    <h2>حكايات في صور</h2>
-    <p>بعض اللحظات تستحق أن تبقى قريبة دائمًا</p>
-  </div>
-  <p class="small-note">اضغطي على أي صورة لمشاهدتها بحجم أكبر.</p>
-  <div class="gallery">
-    <div class="photo"><img src="IMG_20261127_181129_836.jpg" alt="ذكرى 1" onclick="showPhoto(this.src)"></div>
-    <div class="photo"><img src="IMG_20261127_181132_348.jpg" alt="ذكرى 2" onclick="showPhoto(this.src)"></div>
-    <div class="photo"><img src="IMG_20261127_181135_762.jpg" alt="ذكرى 3" onclick="showPhoto(this.src)"></div>
-    <div class="photo"><img src="IMG_20261127_181148_694.jpg" alt="ذكرى 4" onclick="showPhoto(this.src)"></div>
-    <div class="photo"><img src="IMG_20261127_181151_235.jpg" alt="ذكرى 5" onclick="showPhoto(this.src)"></div>
-  </div>
+ <div class="section-title"><h2>حكايات في صور</h2><p>خمس صور... وخمس حكايات من الجمال</p></div>
+ <p class="small-note">كل صورة تحمل غزلًا من عينيّ إليكِ. اضغطي عليها لتقرئيه.</p>
+ <div class="gallery">
+  <div class="photo" onclick="showPhoto(0)"><img src="IMG_20261127_181129_836.jpg" alt="رحمة"><div class="photo-caption"><span>همسة أولى</span>كأن الجمال حين أراد أن يتجسد، اختار ملامحكِ.</div></div>
+  <div class="photo" onclick="showPhoto(1)"><img src="IMG_20261127_181132_348.jpg" alt="رحمة"><div class="photo-caption"><span>في عينيّ</span>في عينيكِ شيء يجعلني أنسى أن للعالم وجوهًا أخرى.</div></div>
+  <div class="photo" onclick="showPhoto(2)"><img src="IMG_20261127_181135_762.jpg" alt="رحمة"><div class="photo-caption"><span>جمالكِ</span>ما أجملكِ حين تكونين أنتِ، بلا محاولة منكِ لتكوني جميلة.</div></div>
+  <div class="photo" onclick="showPhoto(3)"><img src="IMG_20261127_181148_694.jpg" alt="رحمة"><div class="photo-caption"><span>تفاصيلكِ</span>أحبكِ بطريقة تجعل التفاصيل الصغيرة فيكِ حكايات لا أملّها.</div></div>
+  <div class="photo" onclick="showPhoto(4)"><img src="IMG_20261127_181151_235.jpg" alt="رحمة"><div class="photo-caption"><span>يا وردتي</span>لو كان للورد أن يغار، لاختار أن يبتعد عن صورتكِ.</div></div>
+ </div>
+</section>
+
+<div class="divider"></div>
+
+<section id="reflection">
+ <div class="section-title"><h2>ماذا تكونين لي؟</h2><p>خاطرة طويلة... من قلب المحب إلى رحمة</p></div>
+ <article class="reflection">
+  <h2>ماذا تكونين لي؟</h2>
+  <div class="subtitle">إلى رحمة، التي لا تشبه أحدًا ♡</div>
+
+  <p>يا رحمة،</p>
+
+  <p>لا أعرف من أين أبدأ الحديث عنكِ، ولا كيف يمكن للكلمات أن تتسع لإنسانة احتلت في قلبي كل هذا المكان. فبعض المشاعر أكبر من أن تُحكى في جملة، وبعض الأشخاص لا تكفيهم قصيدة، مهما طالت أبياتها.</p>
+
+  <p>أنتِ بالنسبة إليّ لستِ مجرد فتاة أحببتها، ولا مجرد وجه جميل اعتدت رؤيته في خيالي؛ أنتِ الحكاية التي أجدني أعود إليها كلما ابتعدت بي الأيام، والاسم الذي يحمل في قلبي من المعاني أكثر مما تحمله حروفه.</p>
+
+  <p>أحبكِ في تفاصيلكِ التي قد لا تنتبهين إليها، في طريقتكِ، وفي ضحكتكِ، وفي الكلمات التي تقولينها دون أن تعرفي كم تترك من أثر في نفسي. أحب ذلك الجمال الذي لا أستطيع اختزاله في ملامح، لأنكِ في عينيّ أجمل من وصف عابر، وأعمق من أن تكوني مجرد صورة جميلة.</p>
+
+  <p>أحيانًا أتأمل فكرة وجودكِ في حياتي، فأتعجب كيف يستطيع إنسان واحد أن يصبح حاضرًا في هذا العدد الكبير من التفاصيل. كيف يصبح صوته مألوفًا للقلب، وكيف تتحول بعض الأغنيات إلى ذكريات، وبعض الكلمات إلى أشياء نحتفظ بها، وكيف يصبح اسم واحد كافيًا ليوقظ فينا عالمًا كاملًا من المشاعر.</p>
+
+  <p>وأنتِ يا رحمة، لكِ عندي من المحبة ما يجعلني أتمنى لكِ الخير حتى في الأيام التي لا أكون فيها جزءًا من تفاصيلها. أتمنى أن تكون الحياة رفيقة بكِ، وأن تضحكي كثيرًا، وأن تحققي ما تتمنينه، وأن تظلي محتفظة بذلك الشيء الجميل الذي يجعلكِ أنتِ.</p>
+
+  <p>لا أريد أن أصفكِ بكلمات محفوظة عن الجمال، ولا أن أقول إنكِ العالم كله لمجرد أن العبارة تبدو رومانسية؛ أريدكِ أن تعرفي أن لكِ في قلبي قدرًا حقيقيًا، وأن وجودكِ لم يكن أمرًا عاديًا بالنسبة إليّ. لقد صرتِ واحدة من أعزّ الناس إلى قلبي، ومن أكثرهم حضورًا في أفكاري وأمنياتي.</p>
+
+  <p>أنتِ حبيبتي التي أحبها، والوجه الذي يطيب لي تأمله، والصوت الذي أحب سماعه، والإنسانة التي أتمنى أن أراها سعيدة ومطمئنة. أحب أن أراكِ جميلة في عينيكِ أنتِ قبل عينيّ، واثقة من نفسكِ، ومتصالحة مع قلبكِ، ومقبلة على الحياة كما تستحقين.</p>
+
+  <p>ولو سألتِني يومًا: ماذا أكون لكِ؟ سأقول إنكِ لستِ مجرد اسم في هاتفي، ولا مجرد صورة أحتفظ بها، ولا مجرد صوت أبحث عنه حين أشتاق. أنتِ إنسانة لها قدرها ومكانتها، وحضورها الذي لا يشبه حضور أحد. أنتِ من أولئك الذين لا يمرون في العمر مرورًا عاديًا، بل يتركون فيه أثرًا يظل عزيزًا مهما تغيّرت الأيام.</p>
+
+  <p>وربما لن أجد يومًا العبارة التي تشرح لكِ كل ما أشعر به، لكنني سأظل أحاول؛ مرة برسالة، ومرة بأغنية، ومرة بوردة، ومرة بليلة كاملة صنعتها من أجلكِ.</p>
+
+  <p>لأنكِ ببساطة يا رحمة، تستحقين أن تعرفي كم أنتِ محبوبة، وكم أن وجودكِ في حكايتي شيء أعتز به.</p>
+
+  <div class="closing">أحبكِ، يا أجمل حكاياتي ♡</div>
+  <div class="signature">من قلبٍ اختاركِ بين كل الحكايات</div>
+ </article>
 </section>
 
 <div class="divider"></div>
 
 <section id="music">
-  <div class="section-title">
-    <h2>بصوتي ليكي</h2>
-    <p>خمس أغنيات، وكل واحدة فيها جزء من إحساسي</p>
-  </div>
-
-  <div class="music-list">
-    <div class="track featured">
-      <div><span class="track-icon">♫</span> <strong>ليلة رحمة</strong></div>
-      <audio controls preload="none">
-        <source src="ليلة%20رحمة.mp3" type="audio/mpeg">
-      </audio>
-    </div>
-    <div class="track">
-      <div><span class="track-icon">♪</span> <strong>بتكلم عنك</strong></div>
-      <audio controls preload="none">
-        <source src="بتكلم%20عنك.mp3" type="audio/mpeg">
-      </audio>
-    </div>
-    <div class="track">
-      <div><span class="track-icon">♪</span> <strong>بتكلم عني وانتي معايا</strong></div>
-      <audio controls preload="none">
-        <source src="بتكلم%20عني%20وانتي%20معايا.mp3" type="audio/mpeg">
-      </audio>
-    </div>
-    <div class="track">
-      <div><span class="track-icon">♪</span> <strong>صورتها في خيالي</strong></div>
-      <audio controls preload="none">
-        <source src="صورتها%20في%20خيالي.mp3" type="audio/mpeg">
-      </audio>
-    </div>
-    <div class="track">
-      <div><span class="track-icon">♪</span> <strong>وهي بتقول يا بابا</strong></div>
-      <audio controls preload="none">
-        <source src="وهي%20بتقول%20يا%20بابا.mp3" type="audio/mpeg">
-      </audio>
-    </div>
-  </div>
-  <p class="small-note">اختاري ما تحبين سماعه، وكل صوت هنا يحمل ذكرى.</p>
+ <div class="section-title"><h2>بصوتي ليكي</h2><p>خمس أغنيات، وكل واحدة فيها جزء من إحساسي</p></div>
+ <div class="music-list">
+  <div class="track featured"><div><span class="track-icon">♫</span> <strong>ليلة رحمة</strong></div><audio controls preload="none"><source src="ليلة%20رحمة.mp3" type="audio/mpeg"></audio></div>
+  <div class="track"><div><span class="track-icon">♪</span> <strong>بتكلم عنك</strong></div><audio controls preload="none"><source src="بتكلم%20عنك.mp3" type="audio/mpeg"></audio></div>
+  <div class="track"><div><span class="track-icon">♪</span> <strong>بتكلم عني وانتي معايا</strong></div><audio controls preload="none"><source src="بتكلم%20عني%20وانتي%20معايا.mp3" type="audio/mpeg"></audio></div>
+  <div class="track"><div><span class="track-icon">♪</span> <strong>صورتها في خيالي</strong></div><audio controls preload="none"><source src="صورتها%20في%20خيالي.mp3" type="audio/mpeg"></audio></div>
+  <div class="track"><div><span class="track-icon">♪</span> <strong>وهي بتقول يا بابا</strong></div><audio controls preload="none"><source src="وهي%20بتقول%20يا%20بابا.mp3" type="audio/mpeg"></audio></div>
+ </div>
+ <p class="small-note">اختاري ما تحبين سماعه، وكل صوت هنا يحمل ذكرى.</p>
 </section>
 
 <div class="divider"></div>
 
 <section id="garden">
-  <div class="section-title">
-    <h2>الحديقة السرية</h2>
-    <p>هناك مكان صغير لم تصلي إليه الحكاية بعد...</p>
-  </div>
-
-  <div class="garden" id="secretGarden">
-    <div class="symbol">✧ ❦ ✧</div>
-    <h3 style="font-family:Amiri;color:var(--gold);font-size:30px">باب الحديقة المخفية</h3>
-    <p>خلف هذا الباب رسالة أخيرة تنتظركِ.</p>
-    <button class="btn gold" onclick="revealGarden()">افتحي باب الحديقة</button>
-
-    <div class="garden-content">
-      <div class="garden-flowers">🌹 🌹 🌹 🌹 🌹</div>
-      <div class="garden-message">
-        يا رحمة، لو كان للحب مكان يمكن أن نراه، لتمنيت أن يكون حديقة واسعة، فيها ورد كثير، وسماء هادئة، ومكان صغير نجلس فيه بعيدًا عن ضجيج العالم.
-        <br><br>
-        اخترت لكِ هذه الحديقة لأنني أردت أن أخبئ لكِ هنا شيئًا من قلبي؛ شيئًا يقول إنكِ عزيزة، وإن وجودكِ له قيمة لا تختصرها رسالة ولا هدية.
-      </div>
-      <div class="ornament">✧ ❦ ✧</div>
-      <p style="color:var(--gold);font-family:Amiri;font-size:24px">هذه الحديقة لكِ... كلما اشتقتِ إلى الورد.</p>
-    </div>
-  </div>
-</section>
-
-<div class="divider"></div>
-
-<section id="last">
-  <div class="section-title">
-    <h2>قبل أن تنتهي الليلة</h2>
-    <p>كلمة أخيرة لصاحبة القلب الجميل</p>
-  </div>
-  <div class="final-note">
-    مش عارف إذا كنت قدرت أوصف لكِ قد إيه إنتِ غالية عندي،
-    لكن عارف إن كل حاجة حلوة في الليلة دي بدأت من وجودكِ في حياتي.
-    <br><br>
-    أتمنى أن تظل ضحكتكِ قريبة، وأن تحمل لكِ الأيام من الفرح
-    ما يليق بقلبكِ، وأن تعرفي دائمًا أنكِ محبوبة ومقدّرة.
-    <div class="signature">إلى رحمة... بكل الحب ♡</div>
-  </div>
-</section>
-
-<footer>
-  <div class="ornament">❦</div>
-  صُنعت هذه الليلة بحب، من أجلكِ أنتِ
-  <br><span>ليلة رحمة © 2026</span>
-</footer>
-
-<div class="viewer" id="viewer" onclick="hidePhoto()">
-  <button aria-label="إغلاق" onclick="hidePhoto()">×</button>
-  <img id="viewerImage" src="" alt="صورة مكبرة">
-</div>
-
-<script>
-function toggleCard(button){
-  const card=button.closest('.envelope-card');
-  card.classList.toggle('open');
-  button.textContent=card.classList.contains('open')?'أغلقي الظرف':'افتحي الظرف';
-}
-
-function toggleRose(card){
-  card.classList.toggle('open');
-}
-
-function revealGarden(){
-  const garden=document.getElementById('secretGarden');
-  garden.classList.toggle('revealed');
-  const button=garden.querySelector('button');
-  button.textContent=garden.classList.contains('revealed')
-    ?'أغلقي الحديقة':'افتحي باب الحديقة';
-}
-
-function showPhoto(src){
-  document.getElementById('viewerImage').src=src;
-  document.getElementById('viewer').classList.add('show');
-}
-function hidePhoto(){
-  document.getElementById('viewer').classList.remove('show');
-}
-
-// تشغيل تسجيل واحد في كل مرة
-document.querySelectorAll('audio').forEach(player=>{
-  player.addEventListener('play',()=>{
-    document.querySelectorAll('audio').forEach(other=>{
-      if(other!==player) other.pause();
-    });
-  });
-});
-
-// إغلاق عارض الصور بزر Escape
-document.addEventListener('keydown',event=>{
-  if(event.key==='Escape') hidePhoto();
-});
-</script>
-
-</body>
-</html>
+ <div class="section-title"><h2>الحديقة السرية</h2><p>هناك مكان صغير لم تصلي إليه الحكاية بعد...</p></div>
+ <div class="garden" id="secretGarden">
+  <div class="symbol">✧ ❦ ✧</div>
+  <h3 style="font-family:Amiri;color:var(--gold);font-size:30px">باب الحديقة المخفية</h3>
+  <p>خلف هذا الباب رسالة أخيرة تنتظركِ.</p>
+  <button class="btn gold" onclick="revealGarden()">افتحي باب الحديقة</button>
+  <div class="garden-content">
+   <di
